@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شقة فاخرة في القاهرة الجديدة - عقارات Now</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <span class="text-dark">عقارات</span>
+                <span class="text-primary">Now</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            الأنواع
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="properties.html?type=apartment">شقق</a></li>
+                            <li><a class="dropdown-item" href="properties.html?type=villa">فيلات</a></li>
+                            <li><a class="dropdown-item" href="properties.html?type=office">مكاتب</a></li>
+                            <li><a class="dropdown-item" href="properties.html?type=land">أراضي</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">من نحن</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">تواصل معنا</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <a href="#" class="text-decoration-none text-dark">EN</a>
+                    <a href="login.html" class="btn btn-primary">
+                        <i class="bi bi-person"></i>
+                        تسجيل
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <section class="bg-light py-3">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none">الرئيسية</a></li>
+                    <li class="breadcrumb-item"><a href="properties.html" class="text-decoration-none">العقارات</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">شقة فاخرة في القاهرة الجديدة</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Property Details -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Main Content -->
+                <div class="col-lg-8">
+                    <!-- Gallery -->
+                    <div id="propertyGallery" class="carousel slide mb-4" data-bs-ride="carousel">
+                        <div class="carousel-inner rounded-4 overflow-hidden">
+                            <div class="carousel-item active">
+                                <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80" class="d-block w-100" style="height: 450px; object-fit: cover;" alt="Property Image 1">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" class="d-block w-100" style="height: 450px; object-fit: cover;" alt="Property Image 2">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://images.unsplash.com/photo-600607687939-ce8a6c25118c?w=800&q=80" class="d-block w-100" style="height: 450px; object-fit: cover;" alt="Property Image 3">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#propertyGallery" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon bg-dark rounded-circle p-3"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#propertyGallery" data-bs-slide="next">
+                            <span class="carousel-control-next-icon bg-dark rounded-circle p-3"></span>
+                        </button>
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#propertyGallery" data-bs-slide-to="0" class="active bg-primary"></button>
+                            <button type="button" data-bs-target="#propertyGallery" data-bs-slide-to="1" class="bg-primary"></button>
+                            <button type="button" data-bs-target="#propertyGallery" data-bs-slide-to="2" class="bg-primary"></button>
+                        </div>
+                    </div>
+
+                    <!-- Property Info -->
+                    <div class="bg-white rounded-4 p-4 shadow-sm mb-4">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div>
+                                <span class="badge bg-primary mb-2">للبيع</span>
+                                <h1 class="h3 fw-bold mb-2">شقة فاخرة في القاهرة الجديدة</h1>
+                                <p class="text-muted mb-0">
+                                    <i class="bi bi-geo-alt text-primary"></i>
+                                    التجمع الخامس، القاهرة الجديدة
+                                </p>
+                            </div>
+                            <div class="text-start">
+                                <p class="h3 fw-bold text-primary mb-0">2,500,000 ج.م</p>
+                            </div>
+                        </div>
+
+                        <hr>
+
+                        <!-- Quick Features -->
+                        <div class="row g-3 mb-4">
+                            <div class="col-6 col-md-3">
+                                <div class="feature-item">
+                                    <i class="bi bi-arrows-fullscreen text-primary fs-4"></i>
+                                    <div>
+                                        <small class="text-muted d-block">المساحة</small>
+                                        <strong>180 م²</strong>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="feature-item">
+                                    <i class="bi bi-door-open text-primary fs-4"></i>
+                                    <div>
+                                        <small class="text-muted d-block">الغرف</small>
+                                        <strong>3 غرف</strong>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="feature-item">
+                                    <i class="bi bi-droplet text-primary fs-4"></i>
+                                    <div>
+                                        <small class="text-muted d-block">الحمامات</small>
+                                        <strong>2 حمام</strong>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="feature-item">
+                                    <i class="bi bi-building text-primary fs-4"></i>
+                                    <div>
+                                        <small class="text-muted d-block">الطابق</small>
+                                        <strong>الخامس</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Description -->
+                    <div class="bg-white rounded-4 p-4 shadow-sm mb-4">
+                        <h4 class="fw-bold mb-3">الوصف</h4>
+                        <p class="text-muted mb-3">
+                            شقة فاخرة للبيع في أرقى مناطق التجمع الخامس بالقاهرة الجديدة. تتميز الشقة بتصميم عصري وتشطيبات فاخرة من أعلى جودة.
+                        </p>
+                        <p class="text-muted mb-3">
+                            تقع الشقة في موقع استراتيجي قريب من جميع الخدمات والمرافق الأساسية، بما في ذلك المدارس الدولية والمولات التجارية والمستشفيات.
+                        </p>
+                        <p class="text-muted mb-0">
+                            تتكون الشقة من 3 غرف نوم واسعة، 2 حمام، صالة استقبال كبيرة، مطبخ مجهز بالكامل، وبلكونة واسعة بإطلالة رائعة على الحديقة.
+                        </p>
+                    </div>
+
+                    <!-- Amenities -->
+                    <div class="bg-white rounded-4 p-4 shadow-sm mb-4">
+                        <h4 class="fw-bold mb-3">المميزات</h4>
+                        <div class="row g-3">
+                            <div class="col-6 col-md-4">
+                                <div class="d-flex align-items-center gap-2">
+                                    <i class="bi bi-check-circle-fill text-primary"></i>
+                                    <span>تكييف مركزي</span>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-4">
+                                <div class="d-flex align-items-center gap-2">
+                                    <i class="bi bi-check-circle-fill text-primary"></i>
+                                    <span>أمن 24 ساعة</span>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-4">
+                                <div class="d-flex align-items-center gap-2">
+                                    <i class="bi bi-check-circle-fill text-primary"></i>
+                                    <span>مصعد</span>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-4">
+                                <div class="d-flex align-items-center gap-2">
+                                    <i class="bi bi-check-circle-fill text-primary"></i>
+                                    <span>جراج خاص</span>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-4">
+                                <div class="d-flex align-items-center gap-2">
+                                    <i class="bi bi-check-circle-fill text-primary"></i>
+                                    <span>حديقة</span>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-4">
+                                <div class="d-flex align-items-center gap-2">
+                                    <i class="bi bi-check-circle-fill text-primary"></i>
+                                    <span>إنترنت فائق السرعة</span>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-4">
+                                <div class="d-flex align-items-center gap-2">
+                                    <i class="bi bi-check-circle-fill text-primary"></i>
+                                    <span>غاز طبيعي</span>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-4">
+                                <div class="d-flex align-items-center gap-2">
+                                    <i class="bi bi-check-circle-fill text-primary"></i>
+                                    <span>تشطيب سوبر لوكس</span>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-4">
+                                <div class="d-flex align-items-center gap-2">
+                                    <i class="bi bi-check-circle-fill text-primary"></i>
+                                    <span>قريب من المترو</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Location Map -->
+                    <div class="bg-white rounded-4 p-4 shadow-sm">
+                        <h4 class="fw-bold mb-3">الموقع</h4>
+                        <div class="rounded-3 overflow-hidden bg-light" style="height: 300px;">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110502.77988727073!2d31.404953!3d30.007413!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14583d49c0f7d269%3A0x66f7b58fc0a2b24!2sNew%20Cairo%20City!5e0!3m2!1sen!2seg!4v1"
+                                width="100%" 
+                                height="300" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="col-lg-4">
+                    <!-- Agent Card -->
+                    <div class="agent-card mb-4">
+                        <div class="d-flex align-items-center gap-3 mb-4">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Agent" class="rounded-circle" style="width: 70px; height: 70px; object-fit: cover;">
+                            <div>
+                                <h5 class="fw-bold mb-1">أحمد محمد</h5>
+                                <p class="text-muted mb-0">وكيل عقاري معتمد</p>
+                            </div>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <a href="tel:01128336883" class="btn btn-primary btn-lg">
+                                <i class="bi bi-telephone"></i>
+                                اتصل الآن
+                            </a>
+                            <a href="https://wa.me/201128336883" class="btn btn-success btn-lg">
+                                <i class="bi bi-whatsapp"></i>
+                                واتساب
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="bg-white rounded-4 p-4 shadow-sm mb-4">
+                        <h5 class="fw-bold mb-3">أرسل استفسارك</h5>
+                        <form>
+                            <div class="mb-3">
+                                <input type="text" class="form-control" placeholder="الاسم الكامل" required>
+                            </div>
+                            <div class="mb-3">
+                                <input type="tel" class="form-control" placeholder="رقم الهاتف" required>
+                            </div>
+                            <div class="mb-3">
+                                <input type="email" class="form-control" placeholder="البريد الإلكتروني">
+                            </div>
+                            <div class="mb-3">
+                                <textarea class="form-control" rows="4" placeholder="رسالتك">أنا مهتم بهذا العقار وأرغب في الحصول على مزيد من المعلومات.</textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">إرسال</button>
+                        </form>
+                    </div>
+
+                    <!-- Property Stats -->
+                    <div class="bg-light rounded-4 p-4">
+                        <h5 class="fw-bold mb-3">معلومات إضافية</h5>
+                        <ul class="list-unstyled mb-0">
+                            <li class="d-flex justify-content-between py-2 border-bottom">
+                                <span class="text-muted">كود العقار</span>
+                                <strong>PRO-12345</strong>
+                            </li>
+                            <li class="d-flex justify-content-between py-2 border-bottom">
+                                <span class="text-muted">نوع العقار</span>
+                                <strong>شقة</strong>
+                            </li>
+                            <li class="d-flex justify-content-between py-2 border-bottom">
+                                <span class="text-muted">سنة البناء</span>
+                                <strong>2022</strong>
+                            </li>
+                            <li class="d-flex justify-content-between py-2 border-bottom">
+                                <span class="text-muted">التشطيب</span>
+                                <strong>سوبر لوكس</strong>
+                            </li>
+                            <li class="d-flex justify-content-between py-2">
+                                <span class="text-muted">تاريخ الإضافة</span>
+                                <strong>منذ 3 أيام</strong>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Similar Properties -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h3 class="fw-bold mb-4">عقارات مشابهة</h3>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <a href="property-details.html" class="text-decoration-none">
+                        <div class="property-card">
+                            <div class="property-image">
+                                <img src="https://images.unsplash.com/photo-600566753190-17f0baa2a6c3?w=400&q=80" alt="Property">
+                                <span class="property-badge badge-sale">للبيع</span>
+                            </div>
+                            <div class="property-content">
+                                <h5 class="property-title">شقة بحديقة في المعادي</h5>
+                                <p class="property-location">
+                                    <i class="bi bi-geo-alt text-primary"></i>
+                                    المعادي الجديدة، القاهرة
+                                </p>
+                                <div class="property-features">
+                                    <span class="property-feature">
+                                        <i class="bi bi-arrows-fullscreen"></i>
+                                        200 م²
+                                    </span>
+                                    <span class="property-feature">
+                                        <i class="bi bi-door-open"></i>
+                                        3 غرف
+                                    </span>
+                                </div>
+                                <p class="property-price mb-0">1,850,000 ج.م</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <a href="property-details.html" class="text-decoration-none">
+                        <div class="property-card">
+                            <div class="property-image">
+                                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400&q=80" alt="Property">
+                                <span class="property-badge badge-sale">للبيع</span>
+                            </div>
+                            <div class="property-content">
+                                <h5 class="property-title">دوبلكس في العاصمة الإدارية</h5>
+                                <p class="property-location">
+                                    <i class="bi bi-geo-alt text-primary"></i>
+                                    الحي السكني، العاصمة الإدارية
+                                </p>
+                                <div class="property-features">
+                                    <span class="property-feature">
+                                        <i class="bi bi-arrows-fullscreen"></i>
+                                        280 م²
+                                    </span>
+                                    <span class="property-feature">
+                                        <i class="bi bi-door-open"></i>
+                                        4 غرف
+                                    </span>
+                                </div>
+                                <p class="property-price mb-0">3,800,000 ج.م</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <a href="property-details.html" class="text-decoration-none">
+                        <div class="property-card">
+                            <div class="property-image">
+                                <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=400&q=80" alt="Property">
+                                <span class="property-badge badge-sale">للبيع</span>
+                            </div>
+                            <div class="property-content">
+                                <h5 class="property-title">توين هاوس في 6 أكتوبر</h5>
+                                <p class="property-location">
+                                    <i class="bi bi-geo-alt text-primary"></i>
+                                    حدائق أكتوبر، الجيزة
+                                </p>
+                                <div class="property-features">
+                                    <span class="property-feature">
+                                        <i class="bi bi-arrows-fullscreen"></i>
+                                        350 م²
+                                    </span>
+                                    <span class="property-feature">
+                                        <i class="bi bi-door-open"></i>
+                                        4 غرف
+                                    </span>
+                                </div>
+                                <p class="property-price mb-0">4,200,000 ج.م</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section bg-primary text-white py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <a href="contact.html" class="btn btn-light btn-lg w-100">اعلن عن عقارك</a>
+                    <div class="d-flex align-items-center gap-3 mt-4">
+                        <a href="https://wa.me/201128336883" class="btn btn-success btn-lg rounded-circle">
+                            <i class="bi bi-whatsapp"></i>
+                        </a>
+                        <a href="tel:01128336883" class="btn btn-light btn-lg rounded-circle">
+                            <i class="bi bi-telephone"></i>
+                        </a>
+                        <span class="fs-5">01128336883</span>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-center mb-4 mb-lg-0">
+                    <h3 class="fw-bold mb-3">
+                        <span>عقارات</span>
+                        <span class="text-dark">Now</span>
+                    </h3>
+                    <p class="mb-0">يمكن شراء العقارات أو بيعها أو تأجيرها أو استئجارها، ويمكن أن تكون فرصة استثمارية قيمة.</p>
+                </div>
+                <div class="col-lg-4 text-lg-start">
+                    <ul class="list-unstyled mb-0">
+                        <li class="mb-2"><a href="about.html" class="text-white text-decoration-none">من نحن</a></li>
+                        <li><a href="contact.html" class="text-white text-decoration-none">تواصل معنا</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <div class="bg-white text-center py-3">
+        <p class="mb-0 text-muted">جميع الحقوق محفوظة © موقع عقارات Now</p>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عقارات Now - أسهل وآمن وأنسب سعر</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <span class="text-dark">عقارات</span>
+                <span class="text-primary">Now</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            الأنواع
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="properties.html?type=apartment">شقق</a></li>
+                            <li><a class="dropdown-item" href="properties.html?type=villa">فيلات</a></li>
+                            <li><a class="dropdown-item" href="properties.html?type=office">مكاتب</a></li>
+                            <li><a class="dropdown-item" href="properties.html?type=land">أراضي</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">من نحن</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">تواصل معنا</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <a href="#" class="text-decoration-none text-dark">EN</a>
+                    <a href="login.html" class="btn btn-primary">
+                        <i class="bi bi-person"></i>
+                        تسجيل
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section position-relative">
+        <div class="hero-overlay"></div>
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920&q=80" alt="Modern Buildings" class="hero-image">
+        <div class="container position-relative hero-content">
+            <div class="text-center text-white">
+                <h1 class="display-4 fw-bold mb-4">أسهل وآمن و أنسب سعر</h1>
+                <p class="lead mb-5">استكشف العقارات المختلفة و تواصل<br>مع التجار و الشركات الموثوقة</p>
+                
+                <!-- Search Box -->
+                <div class="search-box bg-dark bg-opacity-75 rounded-4 p-4 mx-auto">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <span class="text-white-50">ابحث عن ما تريد</span>
+                        <div class="d-flex gap-4">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="forSale" checked>
+                                <label class="form-check-label text-white" for="forSale">للبيع</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="forRent">
+                                <label class="form-check-label text-white" for="forRent">للإيجار</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row g-2 mb-3">
+                        <div class="col-12">
+                            <div class="input-group">
+                                <input type="text" class="form-control form-control-lg" placeholder="ابحث بالموقع أو اسم المشروع">
+                                <span class="input-group-text bg-white">
+                                    <i class="bi bi-geo-alt"></i>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row g-2">
+                        <div class="col-6 col-md-3">
+                            <select class="form-select">
+                                <option selected>نوع العقار</option>
+                                <option>شقة</option>
+                                <option>فيلا</option>
+                                <option>مكتب</option>
+                                <option>أرض</option>
+                            </select>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <select class="form-select">
+                                <option selected>السعر</option>
+                                <option>أقل من 500,000</option>
+                                <option>500,000 - 1,000,000</option>
+                                <option>1,000,000 - 2,000,000</option>
+                                <option>أكثر من 2,000,000</option>
+                            </select>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <select class="form-select">
+                                <option selected>المساحة</option>
+                                <option>أقل من 100 م²</option>
+                                <option>100 - 200 م²</option>
+                                <option>200 - 300 م²</option>
+                                <option>أكثر من 300 م²</option>
+                            </select>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <button class="btn btn-primary w-100">بحث</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Places Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold mb-2">الأماكن الأكثر شهرة</h2>
+                <p class="text-muted">اختر مكان سكنك أو مشروعك الجديد</p>
+            </div>
+            <div id="placesCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row g-4">
+                            <div class="col-6 col-md-3">
+                                <div class="place-card">
+                                    <img src="https://images.unsplash.com/photo-1549294413-26f195200c16?w=400&q=80" alt="القاهرة الجديدة">
+                                    <div class="place-overlay">
+                                        <span class="place-name">القاهرة الجديدة</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="place-card">
+                                    <img src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=400&q=80" alt="العاصمة الإدارية">
+                                    <div class="place-overlay">
+                                        <span class="place-name">العاصمة الإدارية</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="place-card">
+                                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=400&q=80" alt="العالمين الجديدة">
+                                    <div class="place-overlay">
+                                        <span class="place-name">العالمين الجديدة</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="place-card">
+                                    <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=400&q=80" alt="الساحل الشمالي">
+                                    <div class="place-overlay">
+                                        <span class="place-name">الساحل الشمالي</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row g-4">
+                            <div class="col-6 col-md-3">
+                                <div class="place-card">
+                                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=400&q=80" alt="الشيخ زايد">
+                                    <div class="place-overlay">
+                                        <span class="place-name">الشيخ زايد</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="place-card">
+                                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&q=80" alt="6 أكتوبر">
+                                    <div class="place-overlay">
+                                        <span class="place-name">6 أكتوبر</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="place-card">
+                                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400&q=80" alt="المعادي">
+                                    <div class="place-overlay">
+                                        <span class="place-name">المعادي</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="place-card">
+                                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=400&q=80" alt="مدينة نصر">
+                                    <div class="place-overlay">
+                                        <span class="place-name">مدينة نصر</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-indicators position-relative mt-4">
+                    <button type="button" data-bs-target="#placesCarousel" data-bs-slide-to="0" class="active bg-dark"></button>
+                    <button type="button" data-bs-target="#placesCarousel" data-bs-slide-to="1" class="bg-dark"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Companies Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold mb-2">الشركات الأكثر شهرة</h2>
+                <p class="text-muted">اختر من بين شركات العقارات<br>الموثوقة و المشهورة</p>
+            </div>
+            <div id="companiesCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row g-4">
+                            <div class="col-6 col-md-3">
+                                <div class="company-card">
+                                    <div class="company-logo">
+                                        <i class="bi bi-building fs-1 text-primary"></i>
+                                    </div>
+                                    <span class="company-name">المقاولون العرب</span>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="company-card">
+                                    <div class="company-logo">
+                                        <i class="bi bi-houses fs-1 text-primary"></i>
+                                    </div>
+                                    <span class="company-name">المعمار المرشدي</span>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="company-card">
+                                    <div class="company-logo">
+                                        <i class="bi bi-building fs-1 text-primary"></i>
+                                    </div>
+                                    <span class="company-name">بالم هيلز</span>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="company-card">
+                                    <div class="company-logo">
+                                        <i class="bi bi-houses fs-1 text-primary"></i>
+                                    </div>
+                                    <span class="company-name">المقاولون</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row g-4">
+                            <div class="col-6 col-md-3">
+                                <div class="company-card">
+                                    <div class="company-logo">
+                                        <i class="bi bi-building fs-1 text-primary"></i>
+                                    </div>
+                                    <span class="company-name">طلعت مصطفى</span>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="company-card">
+                                    <div class="company-logo">
+                                        <i class="bi bi-houses fs-1 text-primary"></i>
+                                    </div>
+                                    <span class="company-name">سوديك</span>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="company-card">
+                                    <div class="company-logo">
+                                        <i class="bi bi-building fs-1 text-primary"></i>
+                                    </div>
+                                    <span class="company-name">ماونتن فيو</span>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="company-card">
+                                    <div class="company-logo">
+                                        <i class="bi bi-houses fs-1 text-primary"></i>
+                                    </div>
+                                    <span class="company-name">إعمار مصر</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-indicators position-relative mt-4">
+                    <button type="button" data-bs-target="#companiesCarousel" data-bs-slide-to="0" class="active bg-dark"></button>
+                    <button type="button" data-bs-target="#companiesCarousel" data-bs-slide-to="1" class="bg-dark"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section bg-primary text-white py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <a href="contact.html" class="btn btn-light btn-lg w-100">اعلن عن عقارك</a>
+                    <div class="d-flex align-items-center gap-3 mt-4">
+                        <a href="https://wa.me/201128336883" class="btn btn-success btn-lg rounded-circle">
+                            <i class="bi bi-whatsapp"></i>
+                        </a>
+                        <a href="tel:01128336883" class="btn btn-light btn-lg rounded-circle">
+                            <i class="bi bi-telephone"></i>
+                        </a>
+                        <span class="fs-5">01128336883</span>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-center mb-4 mb-lg-0">
+                    <h3 class="fw-bold mb-3">
+                        <span>عقارات</span>
+                        <span class="text-dark">Now</span>
+                    </h3>
+                    <p class="mb-0">يمكن شراء العقارات أو بيعها أو تأجيرها أو استئجارها، ويمكن أن تكون فرصة استثمارية قيمة. يمكن أن تكون قيمة العقارات...</p>
+                </div>
+                <div class="col-lg-4 text-lg-start">
+                    <ul class="list-unstyled mb-0">
+                        <li class="mb-2"><a href="about.html" class="text-white text-decoration-none">من نحن</a></li>
+                        <li><a href="contact.html" class="text-white text-decoration-none">تواصل معنا</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <div class="bg-white text-center py-3">
+        <p class="mb-0 text-muted">جميع الحقوق محفوظة © موقع عقارات Now</p>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
